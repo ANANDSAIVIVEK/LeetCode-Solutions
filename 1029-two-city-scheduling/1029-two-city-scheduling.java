@@ -1,7 +1,6 @@
 class Solution {
     public int twoCitySchedCost(int[][] costs) {
         Arrays.sort(costs, (a,b) -> Integer.compare(a[0]-a[1], b[0]-b[1]));
-        int totalCost = 0;
         int firstHalf = 0;
         int secondHalf = 0;
 
